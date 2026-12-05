@@ -1,3 +1,5 @@
+> 语言：**中文** · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
+
 # 投资理财公式
 
 记录五个理财公式（#投资 #理财 #成长 #认知）
