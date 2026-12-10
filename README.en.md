@@ -4,6 +4,8 @@
 > **Hard push rule (machine-enforced, set 2026-12-07)**: a local `.git/hooks/pre-push` hook is installed and runs the full verification suite on every push. If any check fails, the push is rejected outright — this is enforced by the hook, not by goodwill. Do not bypass with `--no-verify`, and never verify after pushing.
 
 
+源码 / Source：**[Source code](https://github.com/dujeongil-galaxy/investment-formulas)**
+
 # Investment and Finance Formulas
 
 Five finance formulas recorded (#investment #finance #growth #cognition)

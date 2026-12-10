@@ -4,6 +4,8 @@
 > **推送硬规则（机器强制，2026-12-07 定）**：本机 `.git/hooks/pre-push` 已装好，推送时自动跑全量校验；任一校验项判红，push 直接被拒——这不是靠自觉，是钩子拦截。禁止用 `--no-verify` 绕过，禁止推完再补验。
 
 
+源码 / Source：**[查看源码](https://github.com/dujeongil-galaxy/investment-formulas)**
+
 # 投资理财公式
 
 记录五个理财公式（#投资 #理财 #成长 #认知）
