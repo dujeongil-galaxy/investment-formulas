@@ -23,6 +23,8 @@
 
 > **注意**：GitHub 中国大陆无法直连，建议科学上网访问。
 
+- [家庭教育 · Switch 退货话题讨论](https://dujeongil-galaxy.github.io/parenting-switch-refund-debate/) — 攒钱买主机被退的亲子话题讨论
+
 ## 许可证
 
 MIT License

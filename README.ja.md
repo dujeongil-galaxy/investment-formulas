@@ -23,6 +23,8 @@
 
 > **注意**：GitHub は中国本土から直接接続できないため、規制を回避してアクセスすることを推奨します。
 
+- [子育て · Switch 返金をめぐる議論](https://dujeongil-galaxy.github.io/parenting-switch-refund-debate/) — 貯めた本体を返品された親子の話題
+
 ## ライセンス
 
 MIT License

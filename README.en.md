@@ -23,6 +23,8 @@ This repository records knowledge and formulas related to investment and finance
 
 > **Note**: GitHub cannot be accessed directly from mainland China; it is recommended to use a VPN to access it.
 
+- [Parenting: The Switch Refund Debate](https://dujeongil-galaxy.github.io/parenting-switch-refund-debate/) — parenting and gaming views after a saved-up console was refunded
+
 ## License
 
 MIT License

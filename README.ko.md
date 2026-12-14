@@ -23,6 +23,8 @@
 
 > **주의**: GitHub는 중국 본토에서 직접 연결할 수 없으므로 VPN을 사용해 접속하는 것을 권장합니다.
 
+- [자녀 교육 · Switch 환불 논쟁](https://dujeongil-galaxy.github.io/parenting-switch-refund-debate/) — 모은 돈으로 산 콘솔이 환불된 자녀 교육 논의
+
 ## 라이선스
 
 MIT License
