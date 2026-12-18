@@ -23,8 +23,50 @@
 
 > **주의**: GitHub는 중국 본토에서 직접 연결할 수 없으므로 VPN을 사용해 접속하는 것을 권장합니다.
 
-- [자녀 교육 · Switch 환불 논쟁](https://dujeongil-galaxy.github.io/parenting-switch-refund-debate/) — 모은 돈으로 산 콘솔이 환불된 자녀 교육 논의
 
 ## 라이선스
 
 MIT License
+
+## 친구 링크
+
+같은 계정의 다른 프로젝트(GitHub Pages가 있으면 페이지, 없으면 저장소). 오래된 순.
+
+### 튜토리얼·도구·재테크
+
+- [Git 与 GitHub 中文教程](https://github.com/dujeongil-galaxy/git-github-tutorial)
+- [Visa / Mastercard 多币种余额账本](https://dujeongil-galaxy.github.io/visa-mastercard-balance-ledger/)
+- [Android 每日打卡提醒](https://github.com/dujeongil-galaxy/android-daily-checkin-reminder)
+- [计算机网络入门教程](https://dujeongil-galaxy.github.io/computer-network-beginner-guide/)
+
+### 안전·권리·긴급
+
+- [隧道火灾怎么逃生](https://dujeongil-galaxy.github.io/tunnel-fire-escape/)
+- [隧道 · 九十秒](https://dujeongil-galaxy.github.io/tunnel-fire-escape-sim/)
+- [12321 投诉骚扰电话指南](https://dujeongil-galaxy.github.io/12321-complaint-guide/)
+- [南京 2·23 高层火灾复盘](https://dujeongil-galaxy.github.io/nanjing-223-highrise-fire/)
+- [车主年检维权指南](https://dujeongil-galaxy.github.io/baoli-nianjian-weiquan/)
+- [手机被盗应急指南](https://dujeongil-galaxy.github.io/phone-stolen-emergency-guide/)
+
+### 사회·공공 이슈
+
+- [莆田系医院名单查询](https://dujeongil-galaxy.github.io/putian-hospital-list/)
+- [螃蟹有痛觉吗？](https://dujeongil-galaxy.github.io/crab-pain/)
+- [两起恶性事件记录](https://dujeongil-galaxy.github.io/jp-attacks/)
+- [戒网瘾学校之后](https://dujeongil-galaxy.github.io/internet-addiction-camps/)
+- [师生冲突对比](https://dujeongil-galaxy.github.io/teacher-student-conflict-cases/)
+- [家庭教育 · Switch 退货话题讨论](https://dujeongil-galaxy.github.io/parenting-switch-refund-debate/)
+- [家庭教育 · 女儿勇敢自信话题](https://dujeongil-galaxy.github.io/daughter-brave-over-docile/)
+
+### 데이터·관찰·에세이
+
+- [车载 ETC 与 NOA 收费对比](https://dujeongil-galaxy.github.io/etc-fee-comparison/)
+- [双休购 ShuangxiuGo](https://dujeongil-galaxy.github.io/shuangxiugou/)
+- [婚恋数据溯源核查](https://dujeongil-galaxy.github.io/dating-data-factcheck/)
+- [哈韩的一个理由](https://dujeongil-galaxy.github.io/why-i-like-korea/)
+- [成都地铁 16 年](https://dujeongil-galaxy.github.io/chengdu-metro-16-years/)
+
+### 사이트 홈
+
+- [站点首页](https://dujeongil-galaxy.github.io/) — 同一账号下所有项目的入口
+
