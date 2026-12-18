@@ -68,5 +68,4 @@ MIT License
 
 ### 站点入口
 
-- [站点首页](https://dujeongil-galaxy.github.io/) — 同一账号下所有项目的入口
-
+- [站点首页](https://dujeongil-galaxy.github.io/) —— 同一账号下所有项目的入口
