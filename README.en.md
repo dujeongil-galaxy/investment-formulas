@@ -38,6 +38,7 @@ Other projects under the same account (web page when GitHub Pages exists, otherw
 - [Visa / Mastercard 多币种余额账本](https://dujeongil-galaxy.github.io/visa-mastercard-balance-ledger/)
 - [Android 每日打卡提醒](https://github.com/dujeongil-galaxy/android-daily-checkin-reminder)
 - [计算机网络入门教程](https://dujeongil-galaxy.github.io/computer-network-beginner-guide/)
+- [Windows 安装原理](https://dujeongil-galaxy.github.io/windows-install-principle/)
 
 ### Safety · Rights · Emergency
 
@@ -57,6 +58,9 @@ Other projects under the same account (web page when GitHub Pages exists, otherw
 - [师生冲突对比](https://dujeongil-galaxy.github.io/teacher-student-conflict-cases/)
 - [家庭教育 · Switch 退货话题讨论](https://dujeongil-galaxy.github.io/parenting-switch-refund-debate/)
 - [家庭教育 · 女儿勇敢自信话题](https://dujeongil-galaxy.github.io/daughter-brave-over-docile/)
+- [吉首校园正当防卫案](https://dujeongil-galaxy.github.io/jishou-defense-case/)
+- [医生该救谁](https://dujeongil-galaxy.github.io/doctor-and-the-accused/)
+- [家庭教育 · 懂事孩子吃亏话题](https://dujeongil-galaxy.github.io/docile-kid-loses-out/)
 
 ### Data · Observation · Essays
 
@@ -65,6 +69,7 @@ Other projects under the same account (web page when GitHub Pages exists, otherw
 - [婚恋数据溯源核查](https://dujeongil-galaxy.github.io/dating-data-factcheck/)
 - [哈韩的一个理由](https://dujeongil-galaxy.github.io/why-i-like-korea/)
 - [成都地铁 16 年](https://dujeongil-galaxy.github.io/chengdu-metro-16-years/)
+- [职业学校学生权益保护指南](https://dujeongil-galaxy.github.io/vocational-student-rights/)
 
 ### Site Home
 
