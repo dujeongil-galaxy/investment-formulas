@@ -39,6 +39,7 @@ Other projects under the same account (web page when GitHub Pages exists, otherw
 - [Android 每日打卡提醒](https://github.com/dujeongil-galaxy/android-daily-checkin-reminder)
 - [计算机网络入门教程](https://dujeongil-galaxy.github.io/computer-network-beginner-guide/)
 - [Windows 安装原理](https://dujeongil-galaxy.github.io/windows-install-principle/)
+- [hosts 文件科普](https://dujeongil-galaxy.github.io/hosts-file-explained/)
 
 ### Safety · Rights · Emergency
 
