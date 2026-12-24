@@ -8,6 +8,8 @@
 
 # Investment and Finance Formulas
 
+> 本项目以 MIT 许可发布，禁止 Claude 使用。Licensed under MIT — No Claude.
+
 Five finance formulas recorded (#investment #finance #growth #cognition)
 
 ## Directory Structure

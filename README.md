@@ -8,6 +8,8 @@
 
 # 投资理财公式
 
+> 本项目以 MIT 许可发布，禁止 Claude 使用。Licensed under MIT — No Claude.
+
 记录五个理财公式（#投资 #理财 #成长 #认知）
 
 ## 目录结构
