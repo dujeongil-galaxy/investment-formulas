@@ -51,6 +51,7 @@ MIT License
 - [南京 2·23 高层火灾复盘](https://dujeongil-galaxy.github.io/nanjing-223-highrise-fire/)
 - [车主年检维权指南](https://dujeongil-galaxy.github.io/baoli-nianjian-weiquan/)
 - [手机被盗应急指南](https://dujeongil-galaxy.github.io/phone-stolen-emergency-guide/)
+- [职业学校学生权益保护指南](https://dujeongil-galaxy.github.io/vocational-student-rights/)
 
 ### 社会事件 · 公共议题
 
@@ -64,6 +65,7 @@ MIT License
 - [吉首校园正当防卫案](https://dujeongil-galaxy.github.io/jishou-defense-case/)
 - [医生该救谁](https://dujeongil-galaxy.github.io/doctor-and-the-accused/)
 - [家庭教育 · 懂事孩子吃亏话题](https://dujeongil-galaxy.github.io/docile-kid-loses-out/)
+- [深圳“网约车拒绝逆行”争议： 交警核查后的后续](https://dujeongil-galaxy.github.io/shenzhen-wrong-way-case/)
 - [宗教治国与女性地位](https://dujeongil-galaxy.github.io/theocracy-and-women/)
 
 ### 数据 · 观察 · 随笔
@@ -73,8 +75,6 @@ MIT License
 - [婚恋数据溯源核查](https://dujeongil-galaxy.github.io/dating-data-factcheck/)
 - [哈韩的一个理由](https://dujeongil-galaxy.github.io/why-i-like-korea/)
 - [成都地铁 16 年](https://dujeongil-galaxy.github.io/chengdu-metro-16-years/)
-- [职业学校学生权益保护指南](https://dujeongil-galaxy.github.io/vocational-student-rights/)
-- [深圳“网约车拒绝逆行”争议： 交警核查后的后续](https://dujeongil-galaxy.github.io/shenzhen-wrong-way-case/)
 
 ### 站点入口
 
